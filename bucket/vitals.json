@@ -1,22 +1,22 @@
 {
   "##": "Template. The release workflow fills version, url and hash from the published release and SHA256SUMS.txt, then pushes the result to dragoscv/scoop-vitals as bucket/vitals.json. Scoop does not run the NSIS installer: 7-Zip unpacks it (the #/dl.7z suffix), which gives a portable copy with no Program Files entry, no service and no uninstaller registration. See packaging/winget/README.md for the other channels.",
-  "version": "1.3.1",
+  "version": "1.5.0",
   "description": "A modern, fast system monitor and task manager for Windows.",
   "homepage": "https://vitals.dragoscatalin.ro",
   "license": "MIT",
   "notes": [
     "Vitals is installed as a portable copy. Settings live in %APPDATA%\\Vitals and survive 'scoop uninstall'.",
     "Update with 'scoop update vitals'. The app's own updater installs the full per-machine version instead, so prefer Scoop for updates.",
-    "This package is the desktop app only. The 'vitals' command line is a separate download: vitals-cli_<version>_<arch>.zip, from the same GitHub release (it is not inside the installer yet)."
+    "This package is the desktop app only. The 'vitals' command line is a separate download: vitals-cli_<version>_<arch>.zip, from the same GitHub release. That zip is a portable vitals.exe (plus LICENSE and THIRD_PARTY_NOTICES.md), not something Scoop installs, and it is not inside the installer yet. See docs/cli.md."
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/dragoscv/vitals/releases/download/v1.3.1/Vitals_1.3.1_x64-setup.exe#/dl.7z",
-      "hash": "4d935abd1cdc5e3edbf4e9ba604a3366ea7c027178c70e55bbb959c0bf8b3667"
+      "url": "https://github.com/dragoscv/vitals/releases/download/v1.5.0/Vitals_1.5.0_x64-setup.exe#/dl.7z",
+      "hash": "17299daa3009764fe9945cb893e2291766cc08c6e0802a8e773c4b08e6cd9cb7"
     },
     "arm64": {
-      "url": "https://github.com/dragoscv/vitals/releases/download/v1.3.1/Vitals_1.3.1_arm64-setup.exe#/dl.7z",
-      "hash": "5017495163b6a93affbe9b13a2126da743b153c36017d122d6729cf1f7a6a08c"
+      "url": "https://github.com/dragoscv/vitals/releases/download/v1.5.0/Vitals_1.5.0_arm64-setup.exe#/dl.7z",
+      "hash": "62c5f49a36d880b1dcb12a7ff136c55a9f41976508c6f6ebc067442deaddc243"
     }
   },
   "pre_install": [
