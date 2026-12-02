@@ -1,6 +1,6 @@
 {
   "##": "Template. The release workflow fills version, url and hash from the published release and SHA256SUMS.txt, then pushes the result to dragoscv/scoop-vitals as bucket/vitals.json. Scoop does not run the NSIS installer: 7-Zip unpacks it (the #/dl.7z suffix), which gives a portable copy with no Program Files entry, no service and no uninstaller registration. See packaging/winget/README.md for the other channels.",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "description": "A modern, fast system monitor and task manager for Windows.",
   "homepage": "https://vitals.dragoscatalin.ro",
   "license": "MIT",
@@ -11,12 +11,12 @@
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/dragoscv/vitals/releases/download/v1.6.0/Vitals_1.6.0_x64-setup.exe#/dl.7z",
-      "hash": "a0b9dc404e796e5313f691977f66766bb50305cd296513c009ba2926611b866f"
+      "url": "https://github.com/dragoscv/vitals/releases/download/v1.7.0/Vitals_1.7.0_x64-setup.exe#/dl.7z",
+      "hash": "0eaf1bbdfa1ee26573f3eec131a29cb9559752eccb64b98d2129c9a7d15041b5"
     },
     "arm64": {
-      "url": "https://github.com/dragoscv/vitals/releases/download/v1.6.0/Vitals_1.6.0_arm64-setup.exe#/dl.7z",
-      "hash": "2b64ab60e52c2ce023353dee24cbc5fc8cd43f7707d6ee6ede0e4bc6857ed6ec"
+      "url": "https://github.com/dragoscv/vitals/releases/download/v1.7.0/Vitals_1.7.0_arm64-setup.exe#/dl.7z",
+      "hash": "c7f8f6e82a4463cbe90812698ea4ee413be0c86963c60bbdb0967e22c67673ef"
     }
   },
   "pre_install": [
